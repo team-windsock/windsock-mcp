@@ -1,7 +1,7 @@
 {
   "name": "windsock",
   "version": "0.1.0",
-  "description": "Windsock aircraft intelligence: 38 MCP tools (valuations, FAA registry, cost of ownership, market data, reports, logbooks) plus an aircraft pre-buy workflow skill.",
+  "description": "Aircraft values, comparables, FAA registry and records, airworthiness directives, STCs, cost of ownership, market data and reports for general aviation, plus an aircraft pre-buy workflow skill.",
   "author": {
     "name": "Windsock",
     "email": "team@windsock.ai",

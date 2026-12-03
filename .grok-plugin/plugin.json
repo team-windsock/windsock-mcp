@@ -1,0 +1,20 @@
+{
+  "name": "windsock",
+  "version": "0.1.0",
+  "description": "Aircraft values, comparables, FAA registry and records, airworthiness directives, STCs, cost of ownership, market data and reports for general aviation, plus an aircraft pre-buy workflow skill.",
+  "author": {
+    "name": "Windsock",
+    "email": "team@windsock.ai",
+    "url": "https://windsock.ai"
+  },
+  "homepage": "https://windsock.ai/mcp",
+  "repository": "https://github.com/team-windsock/windsock-mcp",
+  "license": "MIT",
+  "keywords": [
+    "aviation",
+    "aircraft",
+    "valuation",
+    "faa",
+    "mcp"
+  ]
+}

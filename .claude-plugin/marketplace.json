@@ -13,7 +13,7 @@
     {
       "name": "windsock",
       "source": "./",
-      "description": "Aircraft valuations, FAA registry, cost of ownership, market data, reports and logbooks (38 MCP tools) plus an aircraft pre-buy workflow skill.",
+      "description": "Aircraft values, comparables, FAA registry and records, airworthiness directives, STCs, cost of ownership, market data and reports for general aviation, plus an aircraft pre-buy workflow skill.",
       "version": "0.1.0",
       "author": {
         "name": "Windsock",
