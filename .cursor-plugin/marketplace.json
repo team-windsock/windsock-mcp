@@ -1,0 +1,17 @@
+{
+  "name": "windsock",
+  "owner": {
+    "name": "Windsock",
+    "email": "team@windsock.ai"
+  },
+  "metadata": {
+    "description": "Windsock aircraft intelligence: MCP server plus valuation, registry, cost-of-ownership, pre-buy and tax-evidence skills"
+  },
+  "plugins": [
+    {
+      "name": "windsock",
+      "source": "./plugins/windsock",
+      "description": "Aircraft values, comparables, FAA registry and ownership, title records, cost of ownership and tax-office evidence for general aviation, starting from a tail number. Connects to the Windsock MCP server and adds skills for valuing an aircraft, registry and lien lookups, cost of ownership, pre-buy checks and aircraft tax evidence."
+    }
+  ]
+}
