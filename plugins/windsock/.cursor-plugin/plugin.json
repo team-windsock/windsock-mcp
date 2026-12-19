@@ -19,7 +19,7 @@
     "aircraft-tax",
     "general-aviation"
   ],
-  "logo": "assets/icon.png",
+  "logo": ".claude-plugin/icon.png",
   "skills": "./skills/",
   "mcpServers": {
     "windsock": {

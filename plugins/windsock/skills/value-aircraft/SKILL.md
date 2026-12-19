@@ -1,6 +1,6 @@
 ---
 name: value-aircraft
-description: Estimate what a specific aircraft is worth from its registration (US N-number or one of 17 international registers) using Windsock, with an uncertainty range, the inputs behind it and comparable aircraft. Use when someone gives a tail number and asks what it is worth, what to offer or list it at, or how hours, avionics or condition change the price.
+description: "Estimate what a specific aircraft is worth from its registration (US N-number or one of 17 international registers) using Windsock, with an uncertainty range, the inputs behind it and comparable aircraft. Use when someone gives a tail number and asks what it is worth, what to offer or list it at, or how hours, avionics or condition change the price."
 ---
 
 # Value an aircraft (Windsock)

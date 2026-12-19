@@ -1,6 +1,6 @@
 ---
 name: registry-ownership
-description: Look up who an aircraft is registered to, its ownership history, lien status and registration details with Windsock, and order or read an FAA title and airworthiness records search. Use when someone asks who owns a tail number, whether an aircraft has a lien or is financed, how many owners it has had, or wants a title search before buying or lending.
+description: "Look up who an aircraft is registered to, its ownership history, lien status and registration details with Windsock, and order or read an FAA title and airworthiness records search. Use when someone asks who owns a tail number, whether an aircraft has a lien or is financed, how many owners it has had, or wants a title search before buying or lending."
 ---
 
 # Registry and ownership (Windsock)
