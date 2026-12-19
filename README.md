@@ -24,7 +24,9 @@ hosted; you never run it.
 [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_Windsock-24bfa5?style=flat-square&logo=visualstudiocode&logoColor=white)](vscode-insiders:mcp/install?%7B%22name%22%3A%20%22windsock%22%2C%20%22type%22%3A%20%22http%22%2C%20%22url%22%3A%20%22https%3A%2F%2Fwindsock.ai%2Fmcp%22%7D)
 [![Install in Cursor](https://img.shields.io/badge/Cursor-Install_Windsock-000000?style=flat-square)](cursor://anysphere.cursor-deeplink/mcp/install?name=windsock&config=eyJ1cmwiOiAiaHR0cHM6Ly93aW5kc29jay5haS9tY3AifQ==)
 
-Claude Code:
+Claude (claude.ai, desktop and Claude Code): add the [Windsock plugin from Claude's plugin directory](https://claude.ai/customize/plugins/id/527f796d-3080-4f61-a01a-dc1d7c0c15b4%40anthropic-plugin-directory). It brings the server plus skills for valuations, registry and lien lookups, cost of ownership, pre-buy checks and aircraft tax evidence.
+
+Claude Code, server only:
 
 ```bash
 claude mcp add --transport http windsock https://windsock.ai/mcp
