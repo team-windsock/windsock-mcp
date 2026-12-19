@@ -1,6 +1,6 @@
 ---
 name: cost-of-ownership
-description: Estimate what an aircraft costs to own and fly per year and per hour with Windsock (fuel, engine reserve, maintenance, insurance, hangar, loan interest, depreciation, and crew for turbines), for a tail number or a make, model and year. Use when someone asks what it costs to own or operate an aircraft, compares running costs between models, or is budgeting a purchase.
+description: "Estimate what an aircraft costs to own and fly per year and per hour with Windsock (fuel, engine reserve, maintenance, insurance, hangar, loan interest, depreciation, and crew for turbines), for a tail number or a make, model and year. Use when someone asks what it costs to own or operate an aircraft, compares running costs between models, or is budgeting a purchase."
 ---
 
 # Cost of ownership (Windsock)

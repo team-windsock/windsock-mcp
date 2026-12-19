@@ -20,7 +20,7 @@
     "aircraft-tax",
     "general-aviation"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://windsock.ai/mcp",
   "supportUrl": "https://windsock.ai/contact",
   "privacyPolicyUrl": "https://windsock.ai/app/privacy-policy",

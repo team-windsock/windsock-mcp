@@ -1,6 +1,6 @@
 ---
 name: aircraft-prebuy
-description: Evaluate a specific aircraft (US N-number or international registration) the way a careful buyer, broker or lender would: worth, cost to own, comparables, airworthiness directives, and what to check before buying — using the Windsock MCP tools. Use when someone names a tail number and asks what it is worth, whether it is a good buy, what it costs to own, or what to look at before purchase.
+description: "Evaluate a specific aircraft (US N-number or international registration) the way a careful buyer, broker or lender would: worth, cost to own, comparables, airworthiness directives, and what to check before buying — using the Windsock MCP tools. Use when someone names a tail number and asks what it is worth, whether it is a good buy, what it costs to own, or what to look at before purchase."
 ---
 
 # Aircraft pre-buy (Windsock)
