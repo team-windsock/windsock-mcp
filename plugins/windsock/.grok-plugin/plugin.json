@@ -1,7 +1,7 @@
 {
   "name": "windsock",
   "displayName": "Windsock",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Aircraft values, comparables, FAA registry and ownership, title records, cost of ownership and tax-office evidence for general aviation, starting from a tail number. Connects to the Windsock MCP server and adds skills for valuing an aircraft, registry and lien lookups, cost of ownership, pre-buy checks and aircraft tax evidence. Estimates only; not tax, legal or financial advice.",
   "author": {
     "name": "Windsock",
