@@ -7,14 +7,14 @@
   },
   "metadata": {
     "description": "Windsock aircraft intelligence for Claude: MCP server plus valuation, registry, cost-of-ownership, pre-buy and tax-evidence skills",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   "plugins": [
     {
       "name": "windsock",
       "source": "./plugins/windsock",
       "description": "Aircraft values, comparables, FAA registry and ownership, title records, cost of ownership and tax-office evidence for general aviation, starting from a tail number. Connects Claude to the Windsock MCP server and adds skills for valuing an aircraft, registry and lien lookups, cost of ownership, pre-buy checks and aircraft tax evidence. Estimates only; not tax, legal or financial advice.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Windsock",
         "email": "team@windsock.ai"

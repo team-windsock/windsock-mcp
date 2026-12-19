@@ -24,7 +24,7 @@ Use the Windsock MCP tools.
 - `earlier_lien` means a lien was filed between Sep 2022 and Apr 2023 with no release seen since. Say "lien filed, no release seen", not "financed".
 - `lien` and `loan_estimate` both null means unknown. Never say the aircraft is unencumbered or free and clear.
 - `operator_of_record` is the operator of record per its listing as of its date, not proof of who flies the aircraft now. A row with `source_id` `dot_form41_b43` is "reported in the carrier's fleet to the US DOT", not an FAA or Part 121 certificate holder.
-- `owner_type` describes the registrant only. Don't call an owner hidden or a shell company, and don't guess or name a beneficial owner.
+- `owner_type` describes the registrant only. Don't call an owner hidden or a front, and don't guess or name a beneficial owner.
 - In title findings, a lease with `no_termination_found` has no termination on file; never call it active or in force. An empty lease list doesn't mean the aircraft is unleased, because recording a lease is optional.
 - Title findings summarise what the FAA has on file. They are not a title opinion and don't determine airworthiness.
 
