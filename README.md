@@ -30,7 +30,7 @@ Claude Code:
 claude mcp add --transport http windsock https://windsock.ai/mcp
 ```
 
-or install the plugin (adds the server plus an aircraft pre-buy workflow skill; the repo root follows the [Open Plugins](https://open-plugins.com) layout, so Cursor and other Open Plugins clients can import it too):
+or install the plugin, which adds the server plus skills for valuing an aircraft, registry and lien lookups, cost of ownership, pre-buy checks and aircraft tax evidence. The plugin lives in [`plugins/windsock/`](plugins/windsock/):
 
 ```
 /plugin marketplace add team-windsock/windsock-mcp
