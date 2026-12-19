@@ -23,17 +23,11 @@ Give Claude a tail number (a US N-number, or a registration from one of 17 other
 | `aircraft-prebuy` | A buyer's pass over one aircraft: value, cost to own, comparables, airworthiness directives, how it has been flown, and market timing. |
 | `aircraft-tax-evidence` | A tax evidence case for an aircraft you own or manage: the questions your state asks, an estimated range for the charge, and a packet of your records for the tax office. Not tax advice. |
 
-Claude picks the right skill from your question. You can also call one directly, for example `/windsock:value-aircraft N62WP`.
+Claude picks the right skill from your question. You can also ask for one by name, for example the value-aircraft skill.
 
 ## Setup
 
-In Claude Code:
-
-```
-/plugin install windsock --marketplace team-windsock/windsock-mcp
-```
-
-The plugin adds the Windsock MCP server (`https://windsock.ai/mcp`). The first time Claude calls it, you sign in to Windsock in your browser. If you don't have an account, one is created for free when you sign in. In Claude Code you can also run `/mcp` and choose `windsock` to sign in.
+The plugin connects Claude to Windsock's hosted server at https://windsock.ai/mcp. The first time Claude uses it, you sign in to Windsock in your browser. If you don't have an account, one is created for free when you sign in.
 
 The free plan includes up to 100 tool calls a month: lookups, registry search, instant valuations, cost of ownership, reference data (ADs, STCs, avionics, make/models), market metrics, weather and fuel-price forecasts. Valuation reports, aircraft tracking, logbook search and portfolio tools need Windsock Pro, Enterprise or a paid API plan. An FAA title search is a separate per-order charge. When a tool needs a plan you don't have, Claude says which one and carries on with the free tools.
 
