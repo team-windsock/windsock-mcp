@@ -21,7 +21,7 @@ Give Claude a tail number (a US N-number, or a registration from one of 17 other
 | `registry-ownership` | Current registrant, ownership history, lien status and operator of record, plus the FAA title and airworthiness records search (a paid order, placed only after you see the price and agree). |
 | `cost-of-ownership` | Yearly and per-hour cost: fuel, engine reserve, maintenance, insurance, storage, loan interest, depreciation, and crew for turbine aircraft. |
 | `aircraft-prebuy` | A buyer's pass over one aircraft: value, cost to own, comparables, airworthiness directives, how it has been flown, and market timing. |
-| `aircraft-tax-evidence` | A tax evidence case for an aircraft you own or manage: the questions your state asks, an estimated range for the charge, and a packet of your records for the tax office. |
+| `aircraft-tax-evidence` | A tax evidence case for an aircraft you own or manage: the questions your state asks, an estimated range for the charge, and a packet of your records for the tax office. Not tax advice. |
 
 Claude picks the right skill from your question. You can also call one directly, for example `/windsock:value-aircraft N62WP`.
 
@@ -39,6 +39,7 @@ The free plan includes up to 100 tool calls a month: lookups, registry search, i
 
 ## How Windsock words its answers
 
+- **Not tax, legal or financial advice.** Windsock gives estimates and organises records; for your own tax position, ask the tax office or a tax professional.
 - Windsock values are model estimates, not certified appraisals.
 - Lien and financing answers distinguish FAA filings from Windsock's own estimates, and say "unknown" when neither is on record.
 - Tax figures are estimates from your answers and Windsock's value, never a bill. Windsock files nothing and doesn't tell you that you are compliant; the tax office sets the value and the rate.

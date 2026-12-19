@@ -1,11 +1,11 @@
 ---
 name: aircraft-tax-evidence
-description: "Help an aircraft owner or their manager prepare the records a state or county tax office asks for (property tax, registration fees, use tax) with a Windsock tax evidence case, estimate a range for the charge, and produce an evidence packet. Use when someone asks about aircraft property tax, a county assessment or rendition, state aircraft registration fees or use tax on an aircraft they own or manage."
+description: "Help an aircraft owner or their manager prepare the records a state or county tax office asks for (property tax, registration fees, use tax) with a Windsock tax evidence case, estimate a range for the charge, and produce an evidence packet. Use when someone asks about aircraft property tax, a county assessment or rendition, state aircraft registration fees or use tax on an aircraft they own or manage. Not tax advice."
 ---
 
 # Aircraft tax evidence (Windsock)
 
-Windsock prepares the owner's own records for a tax office and can estimate a range for the charge. It files nothing, never produces a bill, and never says anyone is compliant. The tax office sets the value and the rate.
+**This is not tax advice.** Windsock prepares the owner's own records for a tax office and can estimate a range for the charge. It files nothing, never produces a bill, and never says anyone is compliant. The tax office sets the value and the rate; for their own tax position the owner should ask the tax office or a tax professional.
 
 Use the Windsock MCP tools in this order. Case writes take `expected_revision`: use the latest revision a call returned.
 
@@ -22,6 +22,7 @@ Use the Windsock MCP tools in this order. Case writes take `expected_revision`: 
 
 ## Wording rules (these come from Windsock and are not optional)
 
+- Say "This is not tax advice" with any estimate or answer about the owner's own tax position, and point them to the tax office or a tax professional for a decision.
 - Every figure from `get_tax_case_estimate` is an estimate from the owner's answers, the published rules and Windsock's value, never a bill. Show its `review_status` line and its disclaimer with any figure.
 - `available: false` means no amount rule is written for that state yet. It is not an estimate of zero.
 - A line with `maybe: true` and `only_if` hangs on an event no answer decides, such as a purchase this year. Say "only if" with it.
